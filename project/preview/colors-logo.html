@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Colors — Logo Source</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin:0; padding:0; }
+  body {
+    font-family: var(--tr-font-body);
+    background: #FAFBFC;
+    background-image: radial-gradient(at 8% 0%, rgba(14,116,144,0.06) 0, transparent 55%), radial-gradient(at 92% 100%, rgba(196,181,253,0.08) 0, transparent 55%);
+    padding: 18px;
+    color: var(--tr-text);
+  }
+  .lead { font-size: 12px; color: var(--tr-text-70); margin: 0 0 10px; }
+  .row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .swatch {
+    border-radius: 12px;
+    height: 88px;
+    padding: 10px;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    border: 1px solid rgba(255,255,255,0.18);
+  }
+  .swatch .name { font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+  .swatch .hex  { font-size: 11px; font-family: var(--tr-font-mono); opacity: 0.85; }
+</style>
+</head>
+<body>
+  <p class="lead">Sampled from the tree-of-leaves logo. Use as accents on dark glass.</p>
+  <div class="row">
+    <div class="swatch" style="background:#B0E2EA; color:#1B4D5C;"><div class="name">Leaf Aqua</div><div class="hex">#B0E2EA</div></div>
+    <div class="swatch" style="background:#8FAEDB; color:#1B4D5C;"><div class="name">Leaf Blue</div><div class="hex">#8FAEDB</div></div>
+    <div class="swatch" style="background:#B89DD9; color:#1B4D5C;"><div class="name">Leaf Lavender</div><div class="hex">#B89DD9</div></div>
+    <div class="swatch" style="background:#7E4FBF; color: #0F2A36;"><div class="name">Leaf Purple</div><div class="hex">#7E4FBF</div></div>
+    <div class="swatch" style="background:#1B4D5C; color: #0F2A36;"><div class="name">Trunk Teal</div><div class="hex">#1B4D5C</div></div>
+  </div>
+</body>
+</html>

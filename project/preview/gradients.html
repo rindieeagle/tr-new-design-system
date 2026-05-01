@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Gradients</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin:0; padding:0; }
+  body {
+    font-family: var(--tr-font-body);
+    background: #FAFBFC;
+    padding: 18px; color: #0F2A36;
+  }
+  .grad {
+    height: 56px;
+    border-radius: 14px;
+    margin-bottom: 10px;
+    padding: 0 16px;
+    display: flex; align-items: center; justify-content: space-between;
+    color: #0F2A36; font-weight: 600; font-size: 13px;
+  }
+  .meta { font-family: var(--tr-font-mono); font-size: 11px; font-weight: 400; opacity: 0.85; }
+  .g1 { background: linear-gradient(90deg, #0E7490 0%, #0284C7 100%); }
+  .g2 { background: linear-gradient(90deg, #0D9488 0%, #0284C7 50%, #6D5BBA 100%); }
+  .g3 { background: linear-gradient(90deg, #0D9488 0%, #0284C7 50%, #6D5BBA 100%); }
+  .g4 { background: linear-gradient(90deg, #8b5cf6 0%, #6366f1 100%); }
+  .g5 { background: linear-gradient(180deg, #FFFFFF 0%, #F4F8FB 100%); }
+</style>
+</head>
+<body>
+  <div class="grad g1">Primary CTA <span class="meta">cyan-500 → sky-600 (peacock)</span></div>
+  <div class="grad g2">Roadmap Spectrum <span class="meta">teal-300 → sky-400 → lavender-300</span></div>
+  <div class="grad g3">Headline Wash <span class="meta">aqua-200 → sky-300 → lavender-300</span></div>
+  <div class="grad g4">Lavender Accent <span class="meta">violet-500 → indigo-500</span></div>
+  <div class="grad g5">App Backdrop <span class="meta">cyan-800 → cyan-700 → indigo-900</span></div>
+</body>
+</html>

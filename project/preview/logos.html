@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Logo Lockups</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin:0; padding:0; }
+  body {
+    font-family: var(--tr-font-body);
+    background: linear-gradient(180deg, #FFFFFF 0%, #F4F8FB 100%);
+    padding: 18px; color: #0F2A36;
+  }
+  .grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 14px; }
+  .tile {
+    background: #1B3D4D;
+    border-radius: 16px;
+    padding: 14px;
+    height: 130px;
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid rgba(255,255,255,0.3);
+  }
+  .tile img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .tile.dark { background: #FAFBFC; border-color: rgba(255,255,255,0.1); }
+  .meta { margin-top: 6px; font-size: 11px; color: #8FA6B2; font-family: var(--tr-font-mono); }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div>
+      <div class="tile"><img src="../assets/logo-rectangle.png" alt="Rectangle lockup" /></div>
+      <div class="meta">logo-rectangle.png · primary horizontal</div>
+    </div>
+    <div>
+      <div class="tile dark"><img src="../assets/logo.png" alt="Circle" /></div>
+      <div class="meta">logo.png · circle (dark surfaces)</div>
+    </div>
+    <div>
+      <div class="tile"><img src="../assets/logo-vertical.png" alt="Vertical" style="max-height: 110px;" /></div>
+      <div class="meta">logo-vertical.png · stacked</div>
+    </div>
+  </div>
+</body>
+</html>
