@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Therapist Resources — Smart Tools for Modern Therapists</title>
+  <meta name="description" content="Practical, ethics-first AI workflows, ready-to-use worksheets, and digital downloads built by clinicians, for clinicians." />
+  <meta name="author" content="Rindie Eagle, MA, LPCC" />
+  <link rel="icon" href="project/assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    /* Set theme before first paint to avoid flash */
+    (function() {
+      var saved = localStorage.getItem('tr-theme');
+      var pref  = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', saved || pref);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============================================================ HEADER == -->
+  <header class="site-header" role="banner">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="/" class="nav-logo" aria-label="Therapist Resources — home">
+        <img class="logo-light" src="project/assets/logo-rectangle.png" alt="Therapist Resources" />
+        <img class="logo-dark"  src="project/assets/logo.png"           alt="Therapist Resources" />
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#newsletter" class="btn btn-primary btn-sm">Get Started</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <!-- Sun icon (shown in light mode) -->
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+               aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41
+                     M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <!-- Moon icon (shown in dark mode) -->
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+               aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button class="nav-burger" id="nav-burger" type="button"
+                aria-controls="nav-links" aria-expanded="false" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+               aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================================================================ MAIN == -->
+  <main id="main">
+
+    <!-- ===================================================== HERO SECTION == -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow animate-in">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Now in beta · 2026 cohort
+          </span>
+
+          <h1 class="hero-title animate-in delay-1" id="hero-title">
+            <span class="grad">Smart Tools</span>
+            <span class="accent">for Modern Therapists</span>
+          </h1>
+
+          <p class="hero-lead animate-in delay-2">
+            Bridging traditional therapy and modern technology. Practical, ethics-first AI
+            workflows, ready-to-use worksheets, and digital downloads built by clinicians,
+            for clinicians.
+          </p>
+
+          <div class="hero-ctas animate-in delay-3">
+            <a href="#resources" class="btn btn-primary">Explore Resources →</a>
+            <a href="#courses"   class="btn btn-ghost">View Courses</a>
+          </div>
+
+          <div class="hero-stats animate-in delay-4" role="list" aria-label="Key statistics">
+            <div class="stat" role="listitem">
+              <span class="stat-num cyan" aria-label="42 plus">42+</span>
+              <span class="stat-lbl">Worksheets &amp; downloads</span>
+            </div>
+            <div class="stat" role="listitem">
+              <span class="stat-num violet">6</span>
+              <span class="stat-lbl">Self-paced courses</span>
+            </div>
+            <div class="stat" role="listitem">
+              <span class="stat-num teal" aria-label="2400">2,400</span>
+              <span class="stat-lbl">Therapists in the community</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================ RESOURCES SECTION == -->
+    <section id="resources" class="section" aria-labelledby="resources-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Resource Library</span>
+          <h2 class="section-title grad-text" id="resources-title">
+            Latest Resources &amp; Articles
+          </h2>
+        </div>
+
+        <div class="card-grid">
+
+          <!-- Course Card 1 -->
+          <article class="card" id="courses" aria-labelledby="card1-title">
+            <div class="card-cover card-cover--course">
+              <div class="badge-row">
+                <span class="badge badge--level">Intermediate</span>
+                <span class="badge badge--new">New</span>
+              </div>
+              <div class="cover-glyph cover-glyph--course" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                     stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">Course · 6 modules</div>
+              <h3 class="card-title" id="card1-title">AI Foundations for Modern Therapists</h3>
+              <p class="card-desc">Build a HIPAA-aware workflow with practical, ethics-first AI prompts you can use the next time you sit with a client.</p>
+              <div class="card-row">
+                <div class="card-price">$49 <small>USD</small></div>
+                <button class="btn-enroll" type="button" aria-label="Enroll in AI Foundations for Modern Therapists">Enroll Now</button>
+              </div>
+              <div class="card-stats">
+                <span class="card-stat">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  4.5 hrs
+                </span>
+                <span class="card-stat">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                  Self-paced
+                </span>
+                <span class="card-stat">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+                  Workbook
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course Card 2 -->
+          <article class="card" aria-labelledby="card2-title">
+            <div class="card-cover card-cover--course">
+              <div class="badge-row">
+                <span class="badge badge--level">Beginner</span>
+              </div>
+              <div class="cover-glyph cover-glyph--course" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                     stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 20h9"/>
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">Course · 4 modules</div>
+              <h3 class="card-title" id="card2-title">Ethical Note-Writing with AI Assistance</h3>
+              <p class="card-desc">Learn how to protect client confidentiality while using AI tools to cut documentation time in half.</p>
+              <div class="card-row">
+                <div class="card-price">$39 <small>USD</small></div>
+                <button class="btn-enroll" type="button" aria-label="Enroll in Ethical Note-Writing with AI Assistance">Enroll Now</button>
+              </div>
+              <div class="card-stats">
+                <span class="card-stat">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  3 hrs
+                </span>
+                <span class="card-stat">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                  Self-paced
+                </span>
+                <span class="card-stat">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  Certificate
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article Card 1 -->
+          <article class="card" id="articles" aria-labelledby="card3-title">
+            <div class="card-cover card-cover--article">
+              <div class="badge-row">
+                <span class="badge badge--article">Article</span>
+              </div>
+              <div class="cover-glyph cover-glyph--article" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                     stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">Mar 14 · 6 min read</div>
+              <h3 class="card-title" id="card3-title">The Therapist's Guide to Ethical AI Prompts</h3>
+              <p class="card-desc">How to think about confidentiality, bias, and consent before you paste a single client note into a model.</p>
+              <div class="card-row">
+                <div class="card-author">
+                  <div class="avatar" aria-hidden="true"></div>
+                  <span>Rindie Eagle, MA, LPCC</span>
+                </div>
+                <a class="read-more" href="#" aria-label="Read more: The Therapist's Guide to Ethical AI Prompts">
+                  Read more →
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article Card 2 -->
+          <article class="card" aria-labelledby="card4-title">
+            <div class="card-cover card-cover--article">
+              <div class="badge-row">
+                <span class="badge badge--article">Article</span>
+              </div>
+              <div class="cover-glyph cover-glyph--article" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                     stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <path d="M14 2v6h6"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                  <polyline points="10 9 9 9 8 9"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">Apr 2 · 8 min read</div>
+              <h3 class="card-title" id="card4-title">How to Write HIPAA-Safe Client Notes with AI</h3>
+              <p class="card-desc">A practical framework for de-identifying notes before using AI assistance, with real examples and a downloadable checklist.</p>
+              <div class="card-row">
+                <div class="card-author">
+                  <div class="avatar" aria-hidden="true"></div>
+                  <span>Rindie Eagle, MA, LPCC</span>
+                </div>
+                <a class="read-more" href="#" aria-label="Read more: How to Write HIPAA-Safe Client Notes with AI">
+                  Read more →
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /.card-grid -->
+
+        <div class="section-cta">
+          <a href="#" class="btn btn-ghost">Browse all resources →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================= FEATURES SECTION == -->
+    <section id="about" class="section section--tinted" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Why Therapist Resources</span>
+          <h2 class="section-title" id="features-title">Built for Clinicians</h2>
+        </div>
+
+        <div class="features-grid">
+
+          <div class="feature-card">
+            <div class="feature-icon feature-icon--a" aria-hidden="true">
+              <!-- Shield icon -->
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Ethics-First, Always</h3>
+            <p class="feature-desc">Every workflow is designed around clinical ethics. We name the hard questions — consent, bias, confidentiality — before you ever open a prompt.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon feature-icon--b" aria-hidden="true">
+              <!-- Lock icon -->
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">HIPAA-Aware Workflows</h3>
+            <p class="feature-desc">Our note-writing and documentation workflows include de-identification steps and data-handling guides baked directly into the process.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon feature-icon--c" aria-hidden="true">
+              <!-- Users icon -->
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Built by a Clinician</h3>
+            <p class="feature-desc">Rindie Eagle, MA, LPCC is the author and the byline. Not a tech startup. A working therapist who tested every resource in her own practice first.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================== NEWSLETTER SECTION == -->
+    <section id="newsletter" class="section section--newsletter" aria-labelledby="newsletter-title">
+      <div class="container">
+        <div class="newsletter-content">
+          <h2 class="newsletter-title" id="newsletter-title">
+            Join 2,400+ therapists
+          </h2>
+          <p class="newsletter-lead">
+            Get practical AI prompts, ethics-first workflows, and new resources
+            delivered to your inbox. No hype, no vendor pitches.
+          </p>
+          <form class="newsletter-form" action="#" method="post"
+                aria-label="Newsletter sign-up">
+            <div class="newsletter-row">
+              <label class="sr-only" for="nl-email">Email address</label>
+              <input
+                class="newsletter-input"
+                id="nl-email"
+                type="email"
+                name="email"
+                placeholder="your@email.com"
+                required
+                autocomplete="email"
+              />
+              <button class="newsletter-btn" type="submit">
+                Send those prompts →
+              </button>
+            </div>
+            <p class="newsletter-note">No spam. Unsubscribe any time.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================== FOOTER == -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <!-- Footer is always dark-surfaced; always show the circle mark -->
+          <img src="project/assets/logo.png" alt="Therapist Resources" style="height:48px;width:auto;" />
+          <p class="footer-tagline">
+            Smart tools for modern therapists.<br/>
+            <em>"Follow your heart, but take your brain with you."</em>
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#resources">Resources</a>
+          <a href="#courses">Courses</a>
+          <a href="#articles">Articles</a>
+          <a href="#about">About</a>
+          <a href="#">Ethics Policy</a>
+          <a href="#">Privacy</a>
+          <a href="#">Contact</a>
+        </nav>
+
+        <div class="footer-right">
+          <div class="footer-social" aria-label="Social links">
+            <a class="social-btn" href="#" aria-label="LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect width="4" height="12" x="2" y="9"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+            <a class="social-btn" href="#" aria-label="Email newsletter">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-10 5L2 7"/>
+              </svg>
+            </a>
+            <a class="social-btn" href="#" aria-label="RSS feed">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 11a9 9 0 0 1 9 9"/>
+                <path d="M4 4a16 16 0 0 1 16 16"/>
+                <circle cx="5" cy="19" r="1"/>
+              </svg>
+            </a>
+          </div>
+          <div>
+            <a href="#newsletter" class="btn btn-primary btn-sm">Get Started</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="footer-copy">
+        © 2026 Therapist Resources · Rindie Eagle, MA, LPCC ·
+        <a href="#" style="color:inherit;text-decoration:underline;">Ethics Policy</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="theme.js"></script>
+</body>
+</html>
